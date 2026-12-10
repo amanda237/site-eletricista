@@ -1,0 +1,266 @@
+
+/* Configurações gerais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f8;
+    color: #222;
+}
+
+/* Cabeçalho */
+header {
+    background-color: #10243a;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+/* Conteúdo principal */
+main {
+    max-width: 900px;
+    margin: 60px auto;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+main h2 {
+    color: #10243a;
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+main p {
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+/* Botão de contato */
+main a {
+    display: inline-block;
+    background-color: #16a34a;
+    color: white;
+    padding: 15px 30px;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+main a:hover {
+    background-color: #15803d;
+}
+
+/* Rodapé */
+footer {
+    background-color: #10243a;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Menu de navegação */
+nav {
+    background-color: #183752;
+    padding: 18px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 18px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #38bdf8;
+}
+
+/* Seções */
+section {
+    padding: 45px 20px;
+    margin-bottom: 20px;
+    scroll-margin-top: 20px;
+}
+
+section h2 {
+    margin-bottom: 20px;
+}
+
+section p {
+    margin-bottom: 12px;
+}
+
+/* Botão */
+button {
+    background-color: #16a34a;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: #15803d;
+}
+
+/* Adaptação para celulares */
+@media (max-width: 600px) {
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+
+    header h1 {
+        font-size: 25px;
+    }
+
+    main {
+        margin: 20px auto;
+    }
+}
+
+/* Organização dos cartões */
+.servicos-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    max-width: 900px;
+    margin: 30px auto;
+}
+
+/* Cartões individuais */
+.card-servico {
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s;
+}
+
+.card-servico:hover {
+    transform: translateY(-5px);
+}
+
+.card-servico h3 {
+    color: #10243a;
+    margin-bottom: 12px;
+}
+
+.card-servico p {
+    color: #555;
+    line-height: 1.5;
+}
+
+/* Adaptação para celulares */
+@media (max-width: 600px) {
+    .servicos-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+.imagem-principal {
+    width: 100%;
+    max-width: 600px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin: 25px auto;
+    display: block;
+}
+
+/* Área principal do site */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    max-width: 1100px;
+    margin: 50px auto;
+    padding: 40px 20px;
+}
+
+/* Texto */
+.hero-conteudo {
+    flex: 1;
+}
+
+.hero-conteudo h2 {
+    font-size: 36px;
+    color: #10243a;
+    margin-bottom: 20px;
+}
+
+.hero-conteudo p {
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+/* Imagem */
+.hero-imagem {
+    flex: 1;
+}
+
+.hero-imagem img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+/* Celulares */
+@media (max-width: 700px) {
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-conteudo h2 {
+        font-size: 28px;
+    }
+
+    .hero-imagem img {
+        height: 250px;
+    }
+}
+
+/* Formulário de orçamento */
+#form-orcamento {
+    max-width: 500px;
+    margin: 30px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    text-align: left;
+}
+
+#form-orcamento input,
+#form-orcamento select {
+    padding: 13px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+    width: 100%;
+}
+
+#form-orcamento label {
+    font-weight: bold;
+    color: #10243a;
+}
+
+#form-orcamento button {
+    margin-top: 15px;
+}
