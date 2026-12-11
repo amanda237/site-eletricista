@@ -110,7 +110,12 @@
         <input type="text" id="nome" required>
 
         <label for="telefone">Seu telefone:</label>
-        <input type="tel" id="telefone" required>
+     <input
+    type="tel"
+    id="telefone"
+    required
+    placeholder="(51) 99999-9999"
+>
 
         <label for="servico">Serviço desejado:</label>
         <select id="servico" required>
@@ -125,7 +130,10 @@
         <button type="submit">Enviar solicitação</button>
 
     </form>
-
+<p id="mensagem-confirmacao" style="display: none;">
+    Solicitação preparada com sucesso!
+    O WhatsApp foi aberto para você enviar sua mensagem.
+</p>
 </section>
 
 
