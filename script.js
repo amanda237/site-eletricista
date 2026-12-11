@@ -60,4 +60,42 @@ confirmacao.style.display = "block";
 
 formulario.reset();
 });
+// MENU HAMBÚRGUER
 
+const menuBotao = document.getElementById("menu-botao");
+const menuLinks = document.getElementById("menu-links");
+
+// Abrir e fechar o menu
+menuBotao.addEventListener("click", function () {
+
+    menuLinks.classList.toggle("ativo");
+
+    const menuAberto = menuLinks.classList.contains("ativo");
+
+    menuBotao.setAttribute("aria-expanded", menuAberto);
+
+    menuBotao.setAttribute(
+        "aria-label",
+        menuAberto ? "Fechar menu" : "Abrir menu"
+    );
+
+    menuBotao.textContent = menuAberto ? "✕" : "☰";
+
+});
+
+// Fechar o menu ao selecionar uma seção
+menuLinks.querySelectorAll("a").forEach(function (link) {
+
+    link.addEventListener("click", function () {
+
+        menuLinks.classList.remove("ativo");
+
+        menuBotao.setAttribute("aria-expanded", "false");
+
+        menuBotao.setAttribute("aria-label", "Abrir menu");
+
+        menuBotao.textContent = "☰";
+
+    });
+
+});

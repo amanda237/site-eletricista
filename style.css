@@ -69,22 +69,36 @@ footer {
 }
 
 /* Menu de navegação */
-nav {
+/* Menu de navegação */
+.menu-navegacao {
     background-color: #183752;
     padding: 18px;
     text-align: center;
 }
 
-nav a {
-    color: white;
-    text-decoration: none;
-    margin: 0 18px;
-    font-weight: bold;
+.menu-links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 36px;
 }
 
-nav a:hover {
+.menu-links a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+.menu-links a:hover {
     color: #38bdf8;
 }
+
+/* Botão do menu */
+.menu-botao {
+    display: none;
+}
+
 
 /* Seções */
 section {
@@ -263,4 +277,32 @@ button:hover {
 
 #form-orcamento button {
     margin-top: 15px;
+}
+/* Menu responsivo para celulares */
+@media (max-width: 600px) {
+
+    .menu-navegacao {
+        padding: 12px 20px;
+        text-align: right;
+    }
+
+    .menu-botao {
+        display: inline-block;
+        font-size: 25px;
+        padding: 8px 15px;
+        background-color: transparent;
+        color: white;
+    }
+
+    .menu-links {
+        display: none;
+        flex-direction: column;
+        gap: 20px;
+        padding: 20px 0 10px;
+    }
+
+    .menu-links.ativo {
+        display: flex;
+    }
+
 }
