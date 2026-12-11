@@ -339,4 +339,50 @@ button:hover {
         font-size: 14px;
     }
 
+} 
+
+/* Avaliações de clientes */
+.avaliacoes-descricao {
+    color: #555;
+}
+
+.avaliacoes-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    max-width: 1000px;
+    margin: 30px auto;
+}
+
+.card-avaliacao {
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+    text-align: left;
+}
+
+.estrelas {
+    color: #f59e0b;
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.card-avaliacao p {
+    color: #555;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.card-avaliacao h3 {
+    color: #10243a;
+    font-size: 16px;
+    margin-top: 15px;
+}
+
+/* Responsividade das avaliações */
+@media (max-width: 700px) {
+    .avaliacoes-container {
+        grid-template-columns: 1fr;
+    }
 }
